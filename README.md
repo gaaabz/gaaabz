@@ -8,9 +8,9 @@ Based in Peru (GMT-5) | Independent Contractor | Fully remote | [Download my CV]
 
 ## What I'm working on
 
-Two desktop apps in active development, with an open-source release planned:
+Two desktop apps in active development:
 
-- **Jobs Finder** — Collects job postings from LinkedIn, Somewhere, Get on Board, and company boards on Ashby, Greenhouse, and Lever, removes duplicates, and scores each one against your profile with AI, explaining every score. Electron, Next.js, TypeScript, Prisma.
+- **[Jobs Finder](https://github.com/gaaabz/jobs-finder)** — Open source under Apache 2.0. Collects job postings from LinkedIn, Somewhere, Get on Board, and company boards on Ashby, Greenhouse, and Lever, removes duplicates, and scores each one against your profile with AI, explaining every score. Electron, Next.js, TypeScript, Prisma. [gaaabz.dev/jobs-finder](https://gaaabz.dev/jobs-finder)
 - **Aivora** — Local-first agent environment with a harness for content creation, aimed at marketing agencies and independent brands. It works through your own AI coding agents, such as Claude Code and Codex. Electron, React, TypeScript, Vite. [gaaabz.dev/aivora](https://gaaabz.dev/aivora/)
 
 ## Public code
