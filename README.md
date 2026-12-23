@@ -1,40 +1,48 @@
 # Gabriel Sosa
 
-**Senior Full Stack Engineer — Frontend-Focused** | AI-native
+**Senior Frontend Engineer · Full Stack**
 
-Senior engineer with 14+ years of experience, frontend-focused — specializing in **React, Next.js, and TypeScript**, with the backend depth to own a feature from database to UI (**Node.js/NestJS, Laravel, REST APIs, payments**). Deep in component architecture, performance, and complex UI flows — from fintech vault interfaces to real-time dashboards and browser-based games. I build AI-natively, pairing **Spec-Driven Development (SDD)** with AI-assisted delivery, and co-ran a digital agency for 11 years (60+ apps).
+Senior Software Engineer with 14+ years taking products from idea to production in small teams. A **JavaScript/TypeScript** core: **React/Next.js** and **Vue/Nuxt** on the front, **Node.js/NestJS** on the backend, with PostgreSQL, MongoDB, and Redis for data. Strong in the parts that break in production: payment and checkout flows, event-driven pipelines with webhooks, real-time marketplaces, and role-based access control. I also build **agent harnesses**: the skills, subagents, hooks, and quality gates that let a team ship AI-assisted code to one standard.
 
-Based in Peru (GMT-5, full overlap with US Eastern) | Independent Contractor | Fully remote, async-first
+Based in Peru (GMT-5) | Independent Contractor | Fully remote | [Download my CV](https://gaaabz.dev/assets/Gabriel-Sosa-EN.pdf)
 
 ## What I'm working on
 
-- **[linkedin-bot](https://github.com/gaaabz/linkedin-bot)** — Semi-automated LinkedIn job application pipeline with an LLM scoring agent, Telegram notifications, and Easy Apply automation. Built with Python, Playwright, the Anthropic API, PostgreSQL, and python-telegram-bot.
-- **[web3-frontend-skill](https://github.com/gaaabz/web3-frontend-skill)** — Claude Code skill for Web3 frontend development: Wagmi, Viem, RainbowKit, SIWE, wallet flows, on-chain data rendering, and transaction UX patterns.
+Two desktop apps in active development, with an open-source release planned:
+
+- **Jobs Finder** — Collects job postings from LinkedIn, Somewhere, Get on Board, and company boards on Ashby, Greenhouse, and Lever, removes duplicates, and scores each one against your profile with AI, explaining every score. Electron, Next.js, TypeScript, Prisma.
+- **Aivora** — Local-first agent environment with a harness for content creation, aimed at marketing agencies and independent brands. It works through your own AI coding agents, such as Claude Code and Codex. Electron, React, TypeScript, Vite. [gaaabz.dev/aivora](https://gaaabz.dev/aivora/)
+
+## Public code
+
+- **[design-system-storybook](https://github.com/gaaabz/design-system-storybook)** — Accessible (WCAG 2.1 AA), dark-first React components in Storybook, with an interactive dependency and accessibility map.
+- **[equipment-reservation-challenge](https://github.com/gaaabz/equipment-reservation-challenge)** — Shared equipment reservation planner with Next.js, Prisma, and MUI.
 
 ## Stack
 
-**Frontend** — React, Next.js, Vue.js, Nuxt.js, TypeScript, Tailwind CSS, Framer Motion, Design Systems
+**Frontend** — TypeScript, React, Next.js, Vue.js, Nuxt.js, TanStack Query, Zustand, Pinia, Tailwind CSS, Framer Motion, Storybook, Design Systems, accessibility (WCAG 2.1 AA)
 
-**Full Stack & Backend** — Node.js, NestJS, Express, Laravel, REST APIs, Prisma, authentication (NextAuth, JWT, OAuth)
+**Backend & Full Stack** — Node.js, NestJS, REST APIs, webhooks, BFF patterns, RBAC, Prisma, authentication (NextAuth, JWT, OAuth)
 
-**Databases** — PostgreSQL, MongoDB, Redis, MySQL
+**Databases** — PostgreSQL, MySQL, MongoDB, Redis
 
-**Payments** — Culqi, MercadoPago, checkout flows
+**Testing & Quality** — Vitest, Playwright, Testing Library, MSW, axe-core, visual regression
 
-**AI-Assisted Development** — Spec-Driven Development (SDD), Claude Code (Agents, Skills), Codex CLI
+**AI-Assisted Development** — Spec-Driven Development, agent harness engineering, MCP, Claude Code, GitHub Copilot, Codex CLI
+
+**DevOps & Infra** — Docker, GitHub Actions, AWS, Google Cloud, Firebase, Vercel, Railway, Supabase
 
 **Web3 (exposure)** — Wagmi, Viem, Ethers.js, SIWE
 
-**Testing** — Vitest, Playwright
-
 ## Notable work
 
-| Project | What | Context |
-|---------|------|---------|
-| SeaFi | Fintech vaults platform — staking vault UI, real-time balance calculations, rewards countdown with BigInt handling | Built ahead of the company's **$4M round** |
-| Hyacinth | Audit marketplace — Protocol/Auditor dashboards, bidding, real-time chat, multi-source access control | Marketplace generating **$30K/month** in commissions |
-| Wantan Clan | Food e-commerce — storefront and checkout (Culqi), event-driven fulfillment pipeline with webhooks | Real-time order tracking, automated courier dispatch |
-| Dremes | Slot-game platform — smart-contract Factory architecture, Coqnet–Avalanche bridge, reusable React game component | Built end-to-end (frontend, backend, on-chain) |
+| Project | What I built |
+|---------|--------------|
+| Over-All | Multi-tenant SaaS built from scratch as the sole frontend engineer in a three-person founding team, with RBAC, an AI agent harness for the repository, and 460+ test files |
+| Wantan Clan | Food e-commerce: NestJS backend and PostgreSQL schema from scratch, with payment webhooks that dispatch couriers automatically and real-time order tracking |
+| Hyacinth | Audit marketplace: Protocol and Auditor dashboards, bidding, real-time chat, and role-scoped API routes |
+| Dremes | Slot-game platform built end to end around a configurable, asset-driven React game module |
+| SeaFi | Fintech vaults platform: led the v2 redesign, delivered ahead of the company's **$4M funding round** |
 
 ## Get in touch
 
