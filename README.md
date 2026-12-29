@@ -23,7 +23,6 @@ Two open-source desktop apps in active development:
 ## Public code
 
 - **[design-system-storybook](https://github.com/gaaabz/design-system-storybook)** — Accessible (WCAG 2.1 AA), dark-first React components in Storybook, with an interactive dependency and accessibility map.
-- **[equipment-reservation-challenge](https://github.com/gaaabz/equipment-reservation-challenge)** — Shared equipment reservation planner with Next.js, Prisma, and MUI.
 
 ## Stack
 
