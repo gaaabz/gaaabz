@@ -8,10 +8,17 @@ Based in Peru (GMT-5) | Independent Contractor | Fully remote | [Download my CV]
 
 ## What I'm working on
 
-Two desktop apps in active development:
+Two open-source desktop apps in active development:
 
-- **[Jobs Finder](https://github.com/gaaabz/jobs-finder)** — Open source under Apache 2.0. Collects job postings from LinkedIn, Somewhere, Get on Board, and company boards on Ashby, Greenhouse, and Lever, removes duplicates, and scores each one against your profile with AI, explaining every score. Electron, Next.js, TypeScript, Prisma. [gaaabz.dev/jobs-finder](https://gaaabz.dev/jobs-finder)
-- **Aivora** — Local-first agent environment with a harness for content creation, aimed at marketing agencies and independent brands. It works through your own AI coding agents, such as Claude Code and Codex. Electron, React, TypeScript, Vite. [gaaabz.dev/aivora](https://gaaabz.dev/aivora/)
+- **[Jobs Finder](https://github.com/gaaabz/jobs-finder)** — Finds job postings on LinkedIn, Somewhere, Get on Board, Howdy, Strider, and company boards (Ashby, Greenhouse, Lever), and scores each one from 0 to 100 against your profile, with the reasons behind every score. It can also build a CV per position from your own CV. It runs on your own AI CLI, such as Claude Code or Codex, and stores its data on your computer. Electron, Next.js, TypeScript, Prisma, PostgreSQL. Apache 2.0. [Website](https://gaaabz.dev/jobs-finder) · [Download for Windows](https://github.com/gaaabz/jobs-finder/releases/latest)
+- **[Aivora](https://github.com/gaaabz/aivora)** — Helps marketing agencies and independent brands prepare social media content for several clients. You chat with an agent, Claude Code or Codex, that works with each client's brand, content, tasks, and calendar, and only approved pieces get published to Instagram and Facebook. No account and no server of its own. Electron, React, TypeScript, Vite. MIT. [Website](https://gaaabz.dev/aivora/) · [Download for Windows and macOS](https://github.com/gaaabz/aivora/releases/latest)
+
+## Experience
+
+- **Bit Solution Group LLC** — Senior Software Engineer (Frontend), Oct 2025 - Present
+- **Rowship** — Tech Lead · Senior Software Engineer (Full Stack), Oct 2023 - Oct 2025
+- **Freelance** — Senior Software Engineer, 2022 - 2023
+- **Agencia Digital Codea.pe** — Co-Founder & CTO, May 2013 - Oct 2024. 60+ production web applications
 
 ## Public code
 
@@ -39,10 +46,17 @@ Two desktop apps in active development:
 | Project | What I built |
 |---------|--------------|
 | Over-All | Multi-tenant SaaS built from scratch as the sole frontend engineer in a three-person founding team, with RBAC, an AI agent harness for the repository, and 460+ test files |
+| Investep Academy | Investment education platform: led the modernization of a legacy Nuxt.js/Vue app in TypeScript, clearing ~1.5 years of technical debt in 1.5 months |
 | Wantan Clan | Food e-commerce: NestJS backend and PostgreSQL schema from scratch, with payment webhooks that dispatch couriers automatically and real-time order tracking |
 | Hyacinth | Audit marketplace: Protocol and Auditor dashboards, bidding, real-time chat, and role-scoped API routes |
 | Dremes | Slot-game platform built end to end around a configurable, asset-driven React game module |
 | SeaFi | Fintech vaults platform: led the v2 redesign, delivered ahead of the company's **$4M funding round** |
+
+## Certifications
+
+- **Anthropic** — Claude Code agentic AI development course; AI Fluency: Framework & Foundations; AI Fluency: AI Capabilities & Limitations; Claude 101
+- **Platzi** — Frontend Developer Career Path
+- **Udemy** — Advanced courses in Next.js, React, and Vue.js
 
 ## Get in touch
 
